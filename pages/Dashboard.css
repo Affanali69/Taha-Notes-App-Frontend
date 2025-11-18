@@ -1,0 +1,113 @@
+body.bg-dark {
+    background-color: #282c34 !important;
+    color: #f8f9fa !important;
+}
+body.bg-light {
+    background-color: #f4f7fa !important;
+    color: #212529 !important;
+}
+
+.dashboard-container {
+    min-height: 100vh;
+    padding: 2rem 1rem;
+    background: linear-gradient(135deg, #f9f9f9, #e0f7fa);
+}
+
+.dashboard-title {
+    text-shadow: 1px 1px 5px #aaa;
+    font-weight: 600;
+    font-size: 1.8rem;
+}
+
+.logout-btn {
+    border-radius: 12px;
+    transform: translateZ(5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: all 0.3s;
+}
+.logout-btn:hover {
+    transform: translateZ(8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.note-input-group {
+    perspective: 900px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.note-input {
+    flex: 1 1 auto;
+    padding: 0.7rem 1rem;
+    border-radius: 12px;
+    transform: translateZ(5px);
+    transition: all 0.3s;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    font-size: 1rem;
+}
+.note-input:focus {
+    box-shadow: 0 0 12px rgba(0,123,255,0.6);
+    outline: none;
+}
+
+.add-btn, .cancel-btn {
+    border-radius: 12px;
+    transform: translateZ(5px);
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.add-btn:hover, .cancel-btn:hover {
+    transform: translateZ(8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.notes-list {
+    padding: 0;
+    list-style: none;
+}
+
+.note-card {
+    border-radius: 12px;
+    transform: translateZ(3px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: #ffffff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+    cursor: pointer;
+}
+.note-card:hover {
+    transform: translateZ(8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.note-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.note-content {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.note-actions button {
+    margin-left: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .note-input-group {
+        flex-direction: column;
+    }
+    .note-input {
+        width: 100%;
+    }
+    .add-btn, .cancel-btn {
+        width: 100%;
+    }
+}
